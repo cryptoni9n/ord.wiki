@@ -1,7 +1,7 @@
 # Bitcoin Open-Source Project List
 
 ### Ordinals/Runes:
-ord: [https://github.com/ordinals/ord](https://github.com/ordinals/ord)
+- ord: [https://github.com/ordinals/ord](https://github.com/ordinals/ord)
 
 ### Wallets:
 - Alby: [https://github.com/getAlby](https://github.com/getAlby)
